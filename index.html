@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A lightweight Three.js furniture asset viewer." />
+  <title>Furniture | Three.js Demo</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main class="viewer" id="viewer" aria-label="Interactive 3D furniture viewer">
+    <header class="header">
+      <div>
+        <p class="eyebrow">REAL-TIME 3D ASSET</p>
+        <h1>Furniture Demo</h1>
+        <p class="subtitle">Three.js / glTF 2.0</p>
+      </div>
+      <button id="reset" type="button" disabled>Reset view</button>
+    </header>
+    <div id="status" class="status" role="status" aria-live="polite">Loading model…</div>
+    <footer class="footer">Drag to rotate · Scroll or pinch to zoom · Right-drag or two-finger drag to pan</footer>
+  </main>
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
