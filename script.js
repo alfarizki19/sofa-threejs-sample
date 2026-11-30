@@ -57,7 +57,7 @@ const DIRECTIONAL_COLOR = 0xffffff;
 const DIRECTIONAL_INTENSITY = 0.4;
 
 // Horizontal rotation in degrees
-const DIRECTIONAL_ROTATION = 90;
+const DIRECTIONAL_ROTATION = 45;
 
 // Light elevation relative to model
 const DIRECTIONAL_HEIGHT = 3.0;
